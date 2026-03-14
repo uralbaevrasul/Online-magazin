@@ -1,5 +1,6 @@
 import React from 'react';
 import { ShoppingCart, Heart, User, Search } from 'lucide-react'; // Ikonkalar uchun lucide-react kutubxonasi
+import { Link } from 'react-router-dom';
 
 const Navbar = () => {
   return (
@@ -30,10 +31,10 @@ const Navbar = () => {
         {/* O'ng tarafdagi ikonkalari */}
         <div className="flex items-center gap-6 text-white">
           <div className="relative cursor-pointer">
-            <ShoppingCart className="w-7 h-7" />
-            <span className="absolute -top-1 -right-1 bg-white text-[#1B6392] text-[10px] font-bold w-4 h-4 rounded-full flex items-center justify-center">
-              2
-            </span>
+            <Link to={"/Savat"}><ShoppingCart className="w-7 h-7" /></Link>
+            {/* <span className="absolute -top-1 -right-1 bg-white text-[#1B6392] text-[10px] font-bold w-4 h-4 rounded-full flex items-center justify-center">
+              
+            </span> */}
           </div>
           <Heart className="w-7 h-7 cursor-pointer hidden sm:block" />
           <User className="w-7 h-7 cursor-pointer" />
