@@ -124,10 +124,12 @@ export default function CartPage() {
                 </span>
               </div>
 
+              <Link to="/Pay">
               <button className="w-full bg-blue-600 hover:bg-blue-700 text-white font-bold py-4 rounded-2xl transition-all shadow-lg shadow-blue-100 active:scale-[0.98] mb-4">
                 To'lovga o'tish
               </button>
-              
+            
+          </Link>
               <p className="text-[10px] text-gray-400 text-center leading-relaxed">
                 Tugmani bosish orqali siz xizmat ko'rsatish shartlariga rozilik bildirgan hisoblanasiz.
               </p>

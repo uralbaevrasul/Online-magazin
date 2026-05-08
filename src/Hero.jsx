@@ -37,7 +37,6 @@ export default function CliconApp() {
   return (
     <div className="min-h-screen bg-white font-sans text-gray-900">
       <main className="max-w-7xl mx-auto px-4 py-6 md:py-8">
-        
         {/* Yuqori qism (Search/Sort) */}
         <div className="flex flex-col sm:flex-row justify-between items-center mb-6 md:mb-8 gap-4 border-b pb-4">
           <div className="relative w-full sm:w-72 lg:w-96">

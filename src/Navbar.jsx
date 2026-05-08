@@ -1,7 +1,6 @@
 import React from 'react';
 import { ShoppingCart, Heart, User, Search } from 'lucide-react'; // Ikonkalar uchun lucide-react kutubxonasi
 import { Link } from 'react-router-dom';
-
 const Navbar = () => {
   return (
     <header className="w-full">
@@ -16,18 +15,6 @@ const Navbar = () => {
           <span className="text-white text-2xl font-bold tracking-wider">CLICON</span>
         </div>
 
-        {/* Qidiruv tizimi (Markazda) */}
-        <div className="hidden md:flex flex-1 max-w-2xl mx-10">
-          <div className="relative w-full">
-            <input 
-              type="text" 
-              placeholder="Search for anything..." 
-              className="w-full py-2.5 px-4 pr-10 rounded-sm focus:outline-none bg-white text-sm text-gray-700"
-            />
-            <Search className="absolute right-3 top-2.5 text-gray-500 w-5 h-5 cursor-pointer" />
-          </div>
-        </div>
-
         {/* O'ng tarafdagi ikonkalari */}
         <div className="flex items-center gap-6 text-white">
           <div className="relative cursor-pointer">
@@ -40,8 +27,8 @@ const Navbar = () => {
           <User className="w-7 h-7 cursor-pointer" />
         </div>
       </div>
-
       {/* Agar rasmda pastki oq chiziq (breadcrumb yoki menu) bo'lsa, shu yerga qo'shiladi */}
+    
     </header>
   );
 };

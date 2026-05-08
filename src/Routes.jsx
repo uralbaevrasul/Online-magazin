@@ -4,6 +4,7 @@ import CliconApp from './Hero'
 import Navbar from './Navbar'
 import Mahsulot from './Product'
 import CartPage from './Korzina'
+import PayPage from './Paypage'
 
 
 const Routerlar = () => {
@@ -18,6 +19,7 @@ const Routerlar = () => {
                 <Route path='/' element={<CliconApp />} />
                   <Route path='/Mahsulot/:id' element={<Mahsulot/>}/>
                   <Route path='/Savat' element={<CartPage/>}/>
+                  <Route path='/Pay' element={<PayPage/>}/>
                 </Routes>
             
 
